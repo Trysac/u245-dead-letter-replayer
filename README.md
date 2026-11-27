@@ -8,8 +8,10 @@
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-dead-letter-replayer
+pip install "git+https://github.com/Trysac/u245-dead-letter-replayer"
 ```
 
 The runtime code imports only the Python standard library. The import name is `dead_letter_replayer`.
