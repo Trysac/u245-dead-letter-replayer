@@ -1,7 +1,6 @@
 # trysac-dead-letter-replayer
 
 ![CI](https://github.com/Trysac/u245-dead-letter-replayer/workflows/CI/badge.svg)
-![Python Versions](https://img.shields.io/pypi/pyversions/trysac-dead-letter-replayer.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 `dead_letter_replayer` replays messages from a dead letter source to a publisher. It filters by topic, error pattern, failure time, headers and attempts; supports dry runs, rate limiting, optional deletion after publish, transforms, and a JSONL-backed ledger that prevents repeated replays unless `force=True`. The core has no broker dependency: adapters implement `DeadLetterSource` and `Publisher`.
